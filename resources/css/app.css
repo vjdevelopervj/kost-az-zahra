@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Samaritan&display=swap');
+
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --font-poppins: 'Poppins', sans-serif;
+
+    --font-fdl: 'Fleur De Leah', sans-serif;
+
+    --font-noto-serif-display: 'Noto Serif Display', sans-serif;
+
+    --font-noto-sans-samaritan: 'Noto Sans Samaritan', sans-serif;
+
+    --color-primary: #f6339a;
+
+    --color-pink-lace: #f3def7;
+    --color-perfume: #e1c5fc;
+    --color-mauve-hover: #d4acfb;
+    --color-lavender: #cc80db;
+    --color-fuchsia-pink: #b84fce;
+
+    --color-chetwode-blue: #9f8be8;
+    --color-chetwode-blue-1: #af99ff;
+    --color-mauve: #caadff;
+    --color-cupid: #ffc2e2;
+    --color-carnation-pink: #ffadc7;
+    --color-mauvelous: #ff99b6;
+}
+
+@utility primary-gradient-to-top {
+    background-image: linear-gradient(0deg, var(--color-mauve), var(--color-primary));
+}
+
+@utility primary-gradient-to-right {
+    background-image: linear-gradient(90deg, var(--color-mauve), var(--color-primary));
+}
+
+@utility primary-gradient-to-bottom {
+    background-image: linear-gradient(100deg, var(--color-mauve), var(--color-primary));
+}
+
+@utility primary-gradient-to-left {
+    background-image: linear-gradient(270deg, var(--color-mauve), var(--color-primary));
+}
+
+@utility gradient-pending-top {
+    background-image: linear-gradient(0deg, var(--color-pink-lace), var(--color-perfume));
+}
+
+@utility gradient-custom-top {
+    background-image: linear-gradient(0deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-right {
+    background-image: linear-gradient(90deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-bottom {
+    background-image: linear-gradient(180deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-left {
+    background-image: linear-gradient(270deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-top-right {
+    background-image: linear-gradient(45deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-bottom-right {
+    background-image: linear-gradient(135deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-top-left {
+    background-image: linear-gradient(225deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-bottom-left {
+    background-image: linear-gradient(315deg, var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}
+
+@utility gradient-custom-radial {
+    background-image: radial-gradient(var(--color-pink-lace), var(--color-perfume), var(--color-mauve), var(--color-lavender), var(--color-fuchsia-pink));
+}

@@ -1,0 +1,111 @@
+<div id="rooms-view-card" class="bg-white/80 backdrop-blur-xl border border-pink-100 rounded-2xl overflow-hidden shadow-xl shadow-pink-100/50">
+    <div class="flex flex-col p-6 gap-6">
+
+        <div class="flex gap-4 items-center">
+            <div class="text-2xl bg-pink-100 text-pink-600 size-14 rounded-xl flex items-center justify-center shadow-inner">
+                <i class="fa-solid fa-bed"></i>
+            </div>
+            <div class="flex flex-col items-start justify-center">
+                <h1 class="text-2xl font-bold font-noto-serif-display text-gray-800">
+                    <span>Kamar - </span>
+                    <span>B10</span>
+                </h1>
+                <p class="text-sm text-gray-500 font-poppins font-light">Detail spesifikasi kamar</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col gap-5">
+            <div class="flex flex-col gap-3">
+                <div class="w-full h-64 rounded-xl shadow-sm relative group overflow-hidden cursor-pointer" onclick="openModal()">
+                    <img id="main-card-image" src="{{ asset('img/rooms/kamar-pov-1.png') }}" alt="gambar-detail"
+                        class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gray-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <span class="text-white font-poppins font-medium flex items-center gap-2 drop-shadow-md">
+                            <span class="material-icons">zoom_in</span> Lihat gambar lebih besar
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2 overflow-x-auto pb-2 snap-x">
+                    <button type="button" class="card-thumb-btn snap-start flex-shrink-0 w-20 h-14 rounded-lg overflow-hidden border-2 border-pink-500 opacity-100 transition-all duration-300 cursor-pointer">
+                        <img src="{{ asset('img/rooms/kamar-pov-1.png') }}" alt="thumb-1" class="w-full h-full object-cover">
+                    </button>
+                    <button type="button" class="card-thumb-btn snap-start flex-shrink-0 w-20 h-14 rounded-lg overflow-hidden border-2 border-transparent hover:border-pink-300 opacity-60 hover:opacity-100 transition-all duration-300 cursor-pointer">
+                        <img src="{{ asset('img/rooms/kamar-pov-2.png') }}" alt="thumb-2" class="w-full h-full object-cover">
+                    </button>
+                    </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-2">
+                <div class="flex flex-col gap-4">
+                    <div>
+                        <h2 class="text-lg font-noto-serif-display font-bold text-pink-600 border-b border-gray-200 pb-2 mb-3">Spesifikasi Kamar</h2>
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-center gap-3 text-sm text-gray-600 font-poppins">
+                                <i class="fa-solid fa-cube text-pink-400"></i> <p>3.5 x 3 Meter</p>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-gray-600 font-poppins">
+                                <span class="material-icons text-pink-400 text-[1.1rem]">flash_off</span> <p>Tidak Termasuk Listrik</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h2 class="text-lg font-noto-serif-display font-bold text-pink-600 border-b border-gray-200 pb-2 mb-3">Fasilitas Kamar</h2>
+                        <div class="flex flex-wrap items-center justify-start gap-4">
+                            <div class="flex flex-col items-center gap-1.5 text-xs text-gray-500 font-poppins">
+                                <div class="flex items-center justify-center size-10 text-lg bg-pink-50 text-pink-500 rounded-full border border-pink-100"><i class="fa-solid fa-fan"></i></div>
+                                <p>Kipas</p>
+                            </div>
+                            <div class="flex flex-col items-center gap-1.5 text-xs text-gray-500 font-poppins">
+                                <div class="flex items-center justify-center size-10 text-lg bg-pink-50 text-pink-500 rounded-full border border-pink-100"><span class="material-icons text-lg">wifi</span></div>
+                                <p>WiFi</p>
+                            </div>
+                            </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <div>
+                        <h2 class="text-lg font-noto-serif-display font-bold text-pink-600 border-b border-gray-200 pb-2 mb-3">Peraturan Kamar</h2>
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-center gap-3 text-sm text-gray-600 font-poppins">
+                                <span class="material-icons text-pink-400 text-[1.1rem]">reduce_capacity</span> <p>Maks 1 orang/kamar</p>
+                            </div>
+                            <div class="flex items-center gap-3 text-sm text-gray-600 font-poppins">
+                                <span class="material-icons text-pink-400 text-[1.1rem]">family_restroom</span> <p>Bukan pasutri</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-1 mt-auto pt-4 border-t border-gray-100">
+                        <h2 class="text-sm font-poppins font-medium text-gray-500">Harga Sewa</h2>
+                        <div class="flex items-center gap-2 text-pink-600 font-poppins font-bold text-2xl">
+                            <span class="material-icons text-3xl">price_change</span>
+                            <p>Rp 600.000 <span class="text-xs text-gray-400 font-medium font-poppins">/bulan</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button id="booking-sekarang-btn" class="mt-2 bg-pink-500 text-white cursor-pointer hover:bg-pink-600 shadow-md shadow-pink-500/30 transition-all duration-300 ease-in-out w-full py-3.5 flex items-center justify-center gap-3 text-base font-poppins font-medium rounded-xl hover:-translate-y-0.5">
+            <i class="fa-solid fa-bed"></i> <span>Booking Sekarang</span>
+        </button>
+    </div>
+</div>
+
+<section id="image-modal" class="fixed inset-0 z-[60] bg-gray-900/80 backdrop-blur-md hidden flex items-center justify-center p-5 sm:p-10">
+    <div class="absolute inset-0 cursor-pointer" onclick="document.getElementById('image-modal').classList.add('hidden')"></div>
+
+    <div class="relative w-full max-w-5xl bg-transparent z-10 flex flex-col gap-4">
+        <button type="button" onclick="document.getElementById('image-modal').classList.add('hidden')"
+            class="absolute -top-12 right-0 text-white hover:text-pink-300 transition-colors duration-300 cursor-pointer flex items-center gap-1 font-poppins font-medium">
+            <span class="material-icons text-3xl">close</span> Tutup
+        </button>
+
+        <div class="relative w-full h-[50vh] sm:h-[65vh] bg-black/50 rounded-2xl overflow-hidden group border border-white/10 shadow-2xl">
+            </div>
+
+        </div>
+</section>
